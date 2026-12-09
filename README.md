@@ -133,18 +133,5 @@ To change the company being monitored, update both `STOCK_SYMBOL` and `COMPANY_N
 ```text
 stock_news_alert/
 ├── main.py           # Stock retrieval, news lookup and SMS workflow
-├── requirements.txt  # Python dependencies
-├── .env.example      # Blank private configuration template
-├── .gitignore        # Keeps credentials and local files out of Git
 └── README.md         # Project overview and setup instructions
 ```
-
-## Scope and limitations
-
-This is a personal, educational portfolio project. It runs once when launched; it does not continuously monitor markets or include a scheduler. Repeated runs can send repeated alerts for the same trading dates.
-
-Stock prices are the latest available historical daily records before the current New York market date, not a real-time feed. Provider delays, market holidays, API quotas and account plans can affect availability. The daily endpoint uses unadjusted prices, so stock splits and other corporate actions can affect percentage changes. Related news is informational and does not establish the cause of a price movement. The application does not place trades or provide investment advice.
-
-## Acknowledgement
-
-Inspired by the stock trading news alert exercise in my Python bootcamp. The implementation brings together third-party APIs in a configurable notification workflow.
